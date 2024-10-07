@@ -19,29 +19,29 @@
 
 ### 3.1 Demo Kode Alat (Wokwi)
 - [ ] Simulasi di Wokwi
-- [ ] Link project: [Wokwi Project](link_here)
+- [ ] Link project Wokwi Project
 
 ### 3.2 Shield ESP (KiCAD)
 - [ ] Schematic PCB
 - [ ] Layout PCB
 - [ ] File Gerber
-- [ ] Link file KiCAD: [Download](link_here)
+- [ ] Link file KiCAD
 
 ### 3.3 Desain 3D
 - [ ] File 3D desain
 - [ ] Screenshot hasil desain
-- [ ] Link Thingiverse: [Lihat di Thingiverse](link_here)
+- [ ] Link Thingiverse
 
 ### 3.4 Dokumentasi Media
 - [ ] Video demo Wokwi: [Tonton di YouTube](link_here)
-- [ ] Desain UI/UX: [Lihat di Figma](link_here)
+- [ ] Desain UI/UX
 
 ## 4. Pengembangan Software dan Integrasi IoT
 - [ ] Kode backend
 - [ ] Kode frontend
 - [ ] Integrasi IoT platform
 
-## 5. Struktur Repositori
+## 5. Struktur Repositori minimum
 ```
 project-iot/
 ├── docs/
