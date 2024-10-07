@@ -5,7 +5,7 @@
 - [ ] Revisi tujuan produk dan fungsionalitas utama
 
 ## 2. Desain Arsitektur Sistem
-### Hardware
+### HardwareDokumentasi Media
 - [ ] Diagram blok hardware
 - [ ] Spesifikasi komponen yang digunakan
 - [ ] Koneksi antar komponen
@@ -33,7 +33,7 @@
 - [ ] Link Thingiverse
 
 ### 3.4 Dokumentasi Media
-- [ ] Video demo Wokwi: [Tonton di YouTube](link_here)
+- [ ] Video demo Wokwi
 - [ ] Desain UI/UX
 
 ## 4. Pengembangan Software dan Integrasi IoT
