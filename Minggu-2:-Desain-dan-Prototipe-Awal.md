@@ -25,7 +25,7 @@
 - [ ] Schematic PCB
 - [ ] Layout PCB
 - [ ] File Gerber
-- Link file KiCAD: [Download](link_here)
+- [ ] Link file KiCAD: [Download](link_here)
 
 ### 3.3 Desain 3D
 - [ ] File 3D desain
